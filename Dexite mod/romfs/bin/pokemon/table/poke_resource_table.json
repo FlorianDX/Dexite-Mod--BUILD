@@ -4449,6 +4449,53 @@
     },
     {
       Metadata: {
+        Species: 58,
+        AltForm: 1
+      },
+      ModelPath: "bin/pokemon/pm0135_00/mdl/pm0135_00.gfbmdl",
+      ConfigPath: "bin/pokemon/pm0135_00/pm0135_00.gfbpokecfg",
+      ArchivePath: "bin/archive/pokemon/pm0058_41.gfpak",
+      Animations: [
+        {
+          Name: "battle",
+          Path: "bin/pokemon/pm0135_00/anm/pm0135_00_battle.gfbanmcfg"
+        },
+        {
+          Name: "camp",
+          Path: "bin/pokemon/pm0135_00/anm/pm0135_00_camp.gfbanmcfg"
+        },
+        {
+          Name: "field",
+          Path: "bin/pokemon/pm0135_00/anm/pm0135_00_field.gfbanmcfg"
+        }
+      ]
+    },
+    {
+      Metadata: {
+        Species: 58,
+        AltForm: 1,
+        Shiny: true
+      },
+      ModelPath: "bin/pokemon/pm0135_00/mdl/pm0135_00_rare.gfbmdl",
+      ConfigPath: "bin/pokemon/pm0135_00/pm0135_00.gfbpokecfg",
+      ArchivePath: "bin/archive/pokemon/pm0058_41.gfpak",
+      Animations: [
+        {
+          Name: "battle",
+          Path: "bin/pokemon/pm0135_00/anm/pm0135_00_battle.gfbanmcfg"
+        },
+        {
+          Name: "camp",
+          Path: "bin/pokemon/pm0135_00/anm/pm0135_00_camp.gfbanmcfg"
+        },
+        {
+          Name: "field",
+          Path: "bin/pokemon/pm0135_00/anm/pm0135_00_field.gfbanmcfg"
+        }
+      ]
+    },
+    {
+      Metadata: {
         Species: 59
       },
       ModelPath: "bin/pokemon/pm0059_00/mdl/pm0059_00.gfbmdl",
@@ -4489,6 +4536,53 @@
         {
           Name: "field",
           Path: "bin/pokemon/pm0059_00/anm/pm0059_00_field.gfbanmcfg"
+        }
+      ]
+    },
+    {
+      Metadata: {
+        Species: 59,
+        AltForm: 1
+      },
+      ModelPath: "bin/pokemon/pm0815_00/mdl/pm0815_00.gfbmdl",
+      ConfigPath: "bin/pokemon/pm0815_00/pm0815_00.gfbpokecfg",
+      ArchivePath: "bin/archive/pokemon/pm0059_41.gfpak",
+      Animations: [
+        {
+          Name: "battle",
+          Path: "bin/pokemon/pm0815_00/anm/pm0815_00_battle.gfbanmcfg"
+        },
+        {
+          Name: "camp",
+          Path: "bin/pokemon/pm0815_00/anm/pm0815_00_camp.gfbanmcfg"
+        },
+        {
+          Name: "field",
+          Path: "bin/pokemon/pm0815_00/anm/pm0815_00_field.gfbanmcfg"
+        }
+      ]
+    },
+    {
+      Metadata: {
+        Species: 59,
+        AltForm: 1,
+        Shiny: true
+      },
+      ModelPath: "bin/pokemon/pm0815_00/mdl/pm0815_00_rare.gfbmdl",
+      ConfigPath: "bin/pokemon/pm0815_00/pm0815_00.gfbpokecfg",
+      ArchivePath: "bin/archive/pokemon/pm0059_41.gfpak",
+      Animations: [
+        {
+          Name: "battle",
+          Path: "bin/pokemon/pm0815_00/anm/pm0815_00_battle.gfbanmcfg"
+        },
+        {
+          Name: "camp",
+          Path: "bin/pokemon/pm0815_00/anm/pm0815_00_camp.gfbanmcfg"
+        },
+        {
+          Name: "field",
+          Path: "bin/pokemon/pm0815_00/anm/pm0815_00_field.gfbanmcfg"
         }
       ]
     },
